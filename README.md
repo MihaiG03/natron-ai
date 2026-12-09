@@ -44,3 +44,7 @@ Headless: `launcher\NatronAIV2-Watcher.bat "C:\NatronAI\_queue" --once`.
 
 See [BUILD.md](BUILD.md) for the full build, deployment, installer and test
 documentation.
+
+## License
+
+All rights reserved. The source is published for portfolio purposes only; no permission is granted to copy, modify or redistribute it.
