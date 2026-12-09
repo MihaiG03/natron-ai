@@ -1,0 +1,4 @@
+# No pip dependencies.
+# The engine runs inside Natron's embedded Python and uses only the standard
+# library plus the modules Natron itself provides (NatronEngine, NatronGui, PySide).
+# External tools (optional): ffmpeg.exe for ProRes output, Inno Setup 6 for the installer.

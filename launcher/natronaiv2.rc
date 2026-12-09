@@ -1,0 +1,48 @@
+/* Version resources and manifest for NatronAIV2.exe.
+ *
+ * Every field Windows shows in the file properties dialog is populated.
+ * Unsigned binaries with blank or inconsistent version resources are a
+ * well-known heuristic trigger for SmartScreen and AV reputation scoring.
+ */
+
+#include <windows.h>
+
+#define VER_FILE        2,0,0,0
+#define VER_FILE_STR    "2.0.0.0"
+#define VER_PRODUCT     2,0,0,0
+#define VER_PRODUCT_STR "2.0.0.0"
+
+1 RT_MANIFEST "app.manifest"
+
+/* Uncomment once an icon is available:
+   IDI_APPICON ICON "natronaiv2.ico" */
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     VER_FILE
+PRODUCTVERSION  VER_PRODUCT
+FILEFLAGSMASK   VS_FFI_FILEFLAGSMASK
+FILEFLAGS       0x0L
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"          /* US English, Unicode */
+        BEGIN
+            VALUE "CompanyName",      "Natron AI contributors"
+            VALUE "FileDescription",  "Natron AI V2 - Autonomous Motion Graphics Engine"
+            VALUE "FileVersion",      VER_FILE_STR
+            VALUE "InternalName",     "NatronAIV2"
+            VALUE "LegalCopyright",   "Copyright \xA9 2026"
+            VALUE "OriginalFilename", "NatronAIV2.exe"
+            VALUE "ProductName",      "Natron AI V2"
+            VALUE "ProductVersion",   VER_PRODUCT_STR
+            VALUE "Comments",         "Watch-folder automation front end for Natron."
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
